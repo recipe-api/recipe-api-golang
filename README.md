@@ -4,9 +4,11 @@ This is a Go starter kit for the [Recipe API](https://recipe-api.com). It includ
 
 ## Setup
 
+You need Go 1.25 or later.
+
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repo-url>
+    git clone https://github.com/recipe-api/recipe-api-golang.git
     cd recipe-api-golang
     ```
 
@@ -17,12 +19,12 @@ This is a Go starter kit for the [Recipe API](https://recipe-api.com). It includ
 
 3.  **Configure API Key:**
     *   Copy `.env.example` to `.env`
-    *   Get your free API key (no card) at [recipe-api.com/signup](https://recipe-api.com/signup)
+    *   Get a free evaluation API key (no card) at [recipe-api.com/signup](https://recipe-api.com/signup)
     *   Add it to `.env`: `RECIPE_API_KEY=rapi_...`
 
 ## Usage
 
-Run the example scripts to explore the API:
+Run the example scripts to explore the API. Each successful call uses one request from your [plan's allowance](https://recipe-api.com/pricing):
 
 *   **List dietary flags:**
     ```bash
@@ -47,7 +49,7 @@ Run the example scripts to explore the API:
 
 *   **Filter recipes:**
     ```bash
-    go run scripts/05-filter.go --cuisine="Italian" --difficulty="Beginner"
+    go run scripts/05-filter.go --cuisine="Italian" --difficulty="Easy"
     ```
 
 *   **Get full recipe details:**
